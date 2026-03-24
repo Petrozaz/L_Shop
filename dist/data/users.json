@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ad1a4e19-4202-4768-b279-aa82586f403e",
+    "email": "viki21052007@gmail.com",
+    "password": "$2b$10$VyLgXc8t83P6U6ZhICQ4Y.Zr2S.y17KbAm59Oxn.MrqSS00SnRv0i",
+    "name": "Vika",
+    "phone": "80296846219",
+    "createdAt": "2026-03-15T12:39:48.065Z",
+    "cart": [
+      {
+        "productId": "prod_002",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "113ed752-962e-4b73-bc15-a5df6e62c4b1",
+    "email": "miry@mail.ru",
+    "password": "$2b$10$A4ngFKqmIzHoqqhfPx26mOkkGuoddwtzS6aIQO1PXWzm6aUfzarBa",
+    "name": "vika",
+    "phone": "80296846219",
+    "createdAt": "2026-03-16T10:20:06.547Z",
+    "cart": []
+  }
+]

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Shop</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="header-container">
+                <h1>💄 Beauty Shop</h1>
+                <nav>
+                    <a href="/" data-page="home">Главная</a>
+                    <a href="/cart" data-page="cart">Корзина</a>
+                    <a href="/order" data-page="order">Доставка</a>
+                </nav>
+                <div class="auth-buttons" id="authButtons">
+                    <button id="loginBtn" class="btn-outline">Войти</button>
+                    <button id="registerBtn" class="btn-primary">Регистрация</button>
+                </div>
+                <div class="user-info" id="userInfo" style="display: none;">
+                    <span id="userName"></span>
+                    <button id="logoutBtn" class="btn-link">Выйти</button>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <!-- Динамический контент загружается через JS -->
+        </main>
+    </div>
+
+    <!-- Модальное окно авторизации -->
+    <div id="authModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="authForms">
+                <!-- Форма входа -->
+                <form id="loginForm" class="auth-form" data-registration>
+                    <h2>Вход</h2>
+                    <input type="email" id="loginEmail" placeholder="Email" required>
+                    <input type="password" id="loginPassword" placeholder="Пароль" required>
+                    <button type="submit">Войти</button>
+                    <p>Нет аккаунта? <a href="#" id="showRegister">Регистрация</a></p>
+                </form>
+
+                <!-- Форма регистрации -->
+                <form id="registerForm" class="auth-form" style="display: none;" data-registration>
+                    <h2>Регистрация</h2>
+                    <input type="text" id="registerName" placeholder="Имя" required>
+                    <input type="email" id="registerEmail" placeholder="Email" required>
+                    <input type="password" id="registerPassword" placeholder="Пароль" required>
+                    <input type="tel" id="registerPhone" placeholder="Телефон">
+                    <button type="submit">Зарегистрироваться</button>
+                    <p>Уже есть аккаунт? <a href="#" id="showLogin">Войти</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

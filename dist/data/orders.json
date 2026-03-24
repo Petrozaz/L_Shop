@@ -1,0 +1,56 @@
+[
+  {
+    "id": "92894b12-11e9-439a-ac71-0f0869f25868",
+    "userId": "113ed752-962e-4b73-bc15-a5df6e62c4b1",
+    "items": [
+      {
+        "productId": "prod_002",
+        "name": "Помада Rouge Dior",
+        "price": 2800,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 2800,
+    "deliveryAddress": {
+      "street": "Нововиленская 5",
+      "city": "Минск",
+      "postalCode": "333",
+      "country": "Россия"
+    },
+    "contactPhone": "+375296246219",
+    "contactEmail": "miry@mail.ru",
+    "paymentMethod": "cash",
+    "status": "paid",
+    "createdAt": "2026-03-16T10:21:05.216Z"
+  },
+  {
+    "id": "cbcf007f-dacd-4a81-95d0-5ad5b8039af1",
+    "userId": "113ed752-962e-4b73-bc15-a5df6e62c4b1",
+    "items": [
+      {
+        "productId": "prod_002",
+        "name": "Помада Rouge Dior",
+        "price": 2800,
+        "quantity": 1
+      },
+      {
+        "productId": "prod_003",
+        "name": "Парфюмерная вода La Vie Est Belle",
+        "price": 8500,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 11300,
+    "deliveryAddress": {
+      "street": "Каролинская 2,121",
+      "city": "Минск",
+      "postalCode": "444",
+      "country": "Россия"
+    },
+    "contactPhone": "+375445060499",
+    "contactEmail": "roma@top",
+    "paymentMethod": "cash",
+    "status": "paid",
+    "createdAt": "2026-03-16T10:23:24.473Z"
+  }
+]
